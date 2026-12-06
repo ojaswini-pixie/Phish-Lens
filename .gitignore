@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated data and artifacts
+data/raw/*
+data/processed_phishlens.csv
+models/*.joblib
+reports/results/*.json
+reports/results/*.csv
+reports/figures/*.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
